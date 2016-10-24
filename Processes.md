@@ -20,7 +20,7 @@ These features are available in the 'Processes' tab of the main form. Use the ic
 
 * **Other -> Create dump file** : creates a custom dump file of the process' memory.
 
-** *Job -> Add to job** : adds the selected processes to a job. See Jobs.
+* **Job -> Add to job** : adds the selected processes to a job. See Jobs.
 
 * **Job -> Control job** : opens a window with detailed informations about the job related to the selected process
 
