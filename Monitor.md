@@ -14,4 +14,4 @@ To see a "performance counter", select it in the tree. Then the associated graph
 
 * If you check 'Now' box, the right side of the graph will represent the current date/time, else it will represent the date/time you selected
 
-*If you check 'Automatic', or do not check 'Now', or check both, the number of values displayed will be determined by the number you specified (Max. values).
+* If you check 'Automatic', or do not check 'Now', or check both, the number of values displayed will be determined by the number you specified (Max. values).
